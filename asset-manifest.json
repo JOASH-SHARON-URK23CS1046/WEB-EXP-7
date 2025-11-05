@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/budget-calculator/static/css/main.5ff0b016.css",
+    "main.js": "/budget-calculator/static/js/main.e7b6a3dc.js",
+    "index.html": "/budget-calculator/index.html",
+    "main.5ff0b016.css.map": "/budget-calculator/static/css/main.5ff0b016.css.map",
+    "main.e7b6a3dc.js.map": "/budget-calculator/static/js/main.e7b6a3dc.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5ff0b016.css",
+    "static/js/main.e7b6a3dc.js"
+  ]
+}
